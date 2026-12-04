@@ -1,0 +1,4 @@
+interface:
+  display_name: "红火粉丝经济数据"
+  short_description: "查询和集成作者经营、知识付费内容、复盘内容与订单收入数据"
+  default_prompt: "使用 $mcn-api-skill 选择接口并查询我需要的粉丝经济数据。"
