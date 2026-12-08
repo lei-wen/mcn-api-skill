@@ -31,20 +31,20 @@
 如果 Codex 提供 `$skill-installer`，将下面这句话发送给 Codex。
 
 ```text
-使用 $skill-installer 从 GitHub 仓库 lei-wen/mcn_api_skill 的 master 分支安装 mcn-api-skill 目录，使用 git 安装方式。
+使用 $skill-installer 从 GitHub 仓库 lei-wen/mcn-api-skill 的 master 分支安装 mcn-api-skill 目录，使用 git 安装方式。
 ```
 
 对应的安装器参数如下。
 
 ```text
---repo lei-wen/mcn_api_skill --ref master --path mcn-api-skill --method git
+--repo lei-wen/mcn-api-skill --ref master --path mcn-api-skill --method git
 ```
 
 ### 使用安装脚本
 
 ```bash
-git clone --depth 1 --branch master https://github.com/lei-wen/mcn_api_skill.git
-cd mcn_api_skill
+git clone --depth 1 --branch master https://github.com/lei-wen/mcn-api-skill.git
+cd mcn-api-skill
 ./scripts/install.sh codex
 ```
 
