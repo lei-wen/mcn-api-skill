@@ -55,6 +55,8 @@ curl --fail-with-body --silent --show-error --request POST \
 | 订单号 | `order_id` |  |
 | 购买时间 | `pay_time` |  |
 | 消费用户 | `user_nick_name` |  |
+| 消费用户口袋UID | `consumer_uid` |  |
+| 消费用户有料UID | `consumer_you_uid` |  |
 | 作品编号 | `content_id` |  |
 | 创作人 | `creator_nick_name` |  |
 | 作者UID | `author_uid` |  |
